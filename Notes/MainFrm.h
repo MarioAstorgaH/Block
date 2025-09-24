@@ -43,6 +43,8 @@ protected:  // Miembros incrustados de la barra de control
 	CClassView        m_wndClassView;
 	COutputWnd        m_wndOutput;
 	CPropertiesWnd    m_wndProperties;
+	CMFCToolBar    m_wndCustomToolBar;
+
 
 // Funciones de asignación de mensajes generadas
 protected:
@@ -52,6 +54,7 @@ protected:
 	afx_msg void OnApplicationLook(UINT id);
 	afx_msg void OnUpdateApplicationLook(CCmdUI* pCmdUI);
 	afx_msg void OnSettingChange(UINT uFlags, LPCTSTR lpszSection);
+	afx_msg void OnExamenLexico();
 	DECLARE_MESSAGE_MAP()
 
 	BOOL CreateDockingWindows();

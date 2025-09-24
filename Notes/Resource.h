@@ -84,6 +84,7 @@
 #define IDS_FIND_TAB				302
 #define IDS_EXPLORER				305
 #define IDS_EDIT_MENU				306
+#define ID_EXAMEN_LEXICO		32780
 
 // Valores predeterminados siguientes para nuevos objetos
 //
