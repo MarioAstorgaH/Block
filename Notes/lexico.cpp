@@ -2,7 +2,10 @@
 #include <list>
 #include <string>
 #include <cctype>
+#include<pch.h>
+#include <vector>
 #include "lexico.h"
+
 
 
 using namespace std;
