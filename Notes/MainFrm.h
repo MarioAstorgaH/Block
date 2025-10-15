@@ -8,6 +8,7 @@
 #include "OutputWnd.h"
 #include "PropertiesWnd.h"
 
+
 class CMainFrame : public CFrameWndEx
 {
 	

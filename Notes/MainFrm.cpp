@@ -5,7 +5,7 @@
 #include "pch.h"
 #include "framework.h"
 #include "Notes.h"
-
+#include "lexico.h"
 #include "MainFrm.h"
 
 #ifdef _DEBUG
@@ -410,5 +410,7 @@ void CMainFrame::OnSettingChange(UINT uFlags, LPCTSTR lpszSection)
 
 void CMainFrame::OnExamenLexico()
 {
+	m_wndOutput.AddBuildString(_T("Hola papu"));
+
 	AfxMessageBox(_T("Examen lexico no implementado aun"));
 }

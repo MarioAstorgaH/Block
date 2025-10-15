@@ -198,3 +198,7 @@ void COutputList::OnViewOutput()
 
 	}
 }
+// En OutputWnd.cpp
+void COutputWnd::AddBuildString(const CString& str) {
+	m_wndOutputBuild.AddString(str);
+}

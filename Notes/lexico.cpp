@@ -1,10 +1,10 @@
+#include <pch.h>
+#include "lexico.h"
+#include <cctype>
 #include <iostream>
 #include <list>
 #include <string>
-#include <cctype>
-#include<pch.h>
 #include <vector>
-#include "lexico.h"
 
 
 

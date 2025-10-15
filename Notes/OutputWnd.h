@@ -28,7 +28,7 @@ class COutputWnd : public CDockablePane
 // Construcción
 public:
 	COutputWnd() noexcept;
-
+	void AddBuildString(const CString& string);
 	void UpdateFonts();
 
 // Atributos
